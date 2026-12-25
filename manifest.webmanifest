@@ -1,7 +1,7 @@
 {
   "name": "Parking Helper",
   "short_name": "Parking Helper",
-  "start_url": "./",
+  "start_url": "./?v=20261225-2",
   "display": "standalone",
   "background_color": "#eff4f5",
   "theme_color": "#10283b",
